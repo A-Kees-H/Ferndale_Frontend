@@ -1,1 +1,46 @@
-no code in gpt response
+:root {
+  --background: #FFFFFF;           /* white page background */
+  --foreground: #3b2a1a;           /* dark warm brown text for contrast */
+  --card: #FFFFFF;                 /* card background */
+  --card-foreground: #3b2a1a;
+  --popover: #FFFFFF;
+  --popover-foreground: #3b2a1a;
+
+  --primary: #f48928;              /* main warm orange */
+  --primary-foreground: #FFFFFF;   /* text on primary buttons */
+  --secondary: #e6851e;            /* secondary orange variant */
+  --secondary-foreground: #FFFFFF;
+
+  --accent: #f49a3a;               /* lighter orange accent */
+  --accent-foreground: #FFFFFF;
+
+  --muted: #fdf5ee;                /* very light warm background for muted areas */
+  --muted-foreground: #7a5330;
+
+  --destructive: #D92D20;          /* keep as red for destructive actions */
+  --destructive-foreground: #FFFFFF;
+
+  --border: #f3e0cf;
+  --input: #FFFFFF;
+  --ring: #f48928;
+
+  --chart-1: #f48928;
+  --chart-2: #e6851e;
+  --chart-3: #f9b161;
+  --chart-4: #fdf5ee;
+  --chart-5: #D92D20;
+
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #3b2a1a;
+  --sidebar-primary: #f48928;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #e6851e;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #f3e0cf;
+  --sidebar-ring: #f48928;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --radius: 0.75rem;
+}

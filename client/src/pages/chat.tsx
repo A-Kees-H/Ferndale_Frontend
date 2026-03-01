@@ -17,10 +17,10 @@ export default function Chat() {
   const { toast } = useToast();
 
   const sampleQuestions = [
-    { icon: HelpCircle, text: "Placeholder 1" },
-    { icon: Briefcase, text: "Placeholder 2" },
-    { icon: BookOpen, text: "Placeholder 3" },
-    { icon: Mic, text: "Placeholder 4" },
+    { icon: HelpCircle, text: "What information do you need to prepare my personal self-assessment tax return?" },
+    { icon: Briefcase, text: "Can you explain the differences between sole trader and limited company accounts for my small business?" },
+    { icon: BookOpen, text: "How does Ferndale Accountancy handle Making Tax Digital (MTD) quarterly returns?" },
+    { icon: Mic, text: "Can you outline your full business support package, including invoicing and management reporting?" },
   ];
 
   const sendMessageMutation = useMutation({
@@ -155,8 +155,8 @@ export default function Chat() {
         <div className="flex items-center gap-3">
           <img src="/logo.png" alt="Ferndale Logo" className="w-10 h-10 rounded-lg object-contain" />
           <div>
-            <h1 className="text-base font-semibold text-foreground">CV Query Assistant</h1>
-            <p className="text-xs text-muted-foreground">AI-powered resume insights</p>
+            <h1 className="text-base font-semibold text-foreground">Ferndale Accountancy Assistant</h1>
+            <p className="text-xs text-muted-foreground">Personal tax and small business accountancy support</p>
           </div>
         </div>
         <Button
@@ -180,10 +180,10 @@ export default function Chat() {
                   <MessageCircle className="w-10 h-10 text-primary" />
                 </div>
                 <h2 className="text-2xl font-semibold mb-2 text-foreground">
-                  Welcome to CV Query Assistant
+                  Welcome to Ferndale Accountancy Assistant
                 </h2>
                 <p className="text-muted-foreground mb-8 max-w-md mx-auto">
-                  I'm a LangChain agent using RAG to answer questions about Kees Hartley's late 2025 CV. Ask me anything!
+                  Ask questions about our accountancy and tax services for small companies and individuals, including full business support, payroll, VAT and Making Tax Digital.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3 max-w-2xl mx-auto">
                   {sampleQuestions.map((q, idx) => (
@@ -276,7 +276,7 @@ export default function Chat() {
                   value={inputValue}
                   onChange={handleInputChange}
                   onKeyDown={handleKeyDown}
-                  placeholder="Ask anything about the Ferndale Accountancy..."
+                  placeholder="Ask anything about Ferndale Accountancy's tax and business support services..."
                   className="w-full px-4 py-3 pr-12 bg-card border border-border rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring resize-none max-h-32 scrollbar-thin min-h-[52px]"
                 />
                 <Button
@@ -304,7 +304,7 @@ export default function Chat() {
           <div className="mt-3 flex justify-center">
             <Button onClick={() => setIsPdfViewerOpen(true)} variant="outline" className="gap-2">
               <FileText className="w-4 h-4" />
-              View CV (PDF)
+              View Service Brochure (PDF)
             </Button>
           </div>
         </div>
@@ -319,7 +319,7 @@ export default function Chat() {
               <div className="flex items-center gap-3 cursor-pointer hover:bg-muted/50 transition-colors rounded-md px-2 py-1" onClick={() => setIsPdfViewerOpen(false)}>
                 <FileText className="w-5 h-5 text-primary" />
                 <div>
-                  <h2 className="text-lg font-semibold text-foreground">CV Document</h2>
+                  <h2 className="text-lg font-semibold text-foreground">Ferndale Accountancy Services</h2>
                   <p className="text-xs text-muted-foreground">Click here or press ESC to close</p>
                 </div>
               </div>
@@ -340,7 +340,7 @@ export default function Chat() {
 
             <div className="h-[calc(100%-4rem)] flex items-center justify-center p-6 overflow-auto">
               <div className="w-[90%] h-full bg-background rounded-lg border border-border overflow-hidden">
-                <iframe src="/cv.pdf" className="w-full h-full" title="CV Document" />
+                <iframe src="/cv.pdf" className="w-full h-full" title="Ferndale Accountancy Services" />
               </div>
             </div>
           </div>
